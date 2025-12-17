@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build outputs
+target/
+dist/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Spring Boot
+.mvn/
+mvnw
+mvnw.cmd
+
+# ML Model (large file)
+outbreak_model.joblib
+
+# Test data (if large)
+test_data/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
